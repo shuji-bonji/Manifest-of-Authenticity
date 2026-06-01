@@ -42,8 +42,6 @@ MoA は、デジタルコンテンツの出自と完全性の証明が必要な�
 - **公文書の改竄対策** — 公的記録の長期検証可能性
 - **市民情報インフラ** — 署名付き告知配信、透明性ログ
 
-特定の応用実装の例として、[civil-defense-jp/civil-signed-bulletin](https://github.com/civil-defense-jp/civil-signed-bulletin)（市民防衛コンテキストでの応用）があります。
-
 ## 標準準拠
 
 - **RFC** : 5652 (CMS), 7515 (JWS), 3161 (TSP)
